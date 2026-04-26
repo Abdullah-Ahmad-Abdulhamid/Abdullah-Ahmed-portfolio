@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Abdullah Ahmed</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-color);
+            box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2);
+        }
+
+        .project-icon {
+            font-size: 35px;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .project-card h2 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tech-tag {
+            background: rgba(59, 130, 246, 0.1);
+            color: var(--accent-color);
+            font-size: 11px;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .back-nav {
+            margin-bottom: 30px;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .modal-links {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .m-link {
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.05);
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <div class="logo">A<span>A</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html" class="active" style="color: var(--accent-color);">Projects</a>
+            <a href="#" id="openContact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="back-nav">
+            <a href="index.html" style="color: var(--text-secondary); text-decoration: none; font-size: 14px;">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+        </div>
+
+        <div class="section-title">
+            <i class="fa-solid fa-code-branch"></i> FEATURED PROJECTS
+        </div>
+
+        <div class="projects-grid">
+
+            <a href="https://github.com/Abdullah-Ahmad-Abdulhamid/Agrisky-Api.git" target="_blank" class="project-card">
+                <div>
+                    <div class="project-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h2>Agrisky API</h2>
+                    <p>A robust backend built with ASP.NET Core featuring JWT authentication, caching, and performance optimization.</p>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-tag">ASP.NET Core</span>
+                    <span class="tech-tag">JWT</span>
+                    <span class="tech-tag">Caching</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/Abdullah-Ahmad-Abdulhamid/HMS.git" target="_blank" class="project-card">
+                <div>
+                    <div class="project-icon"><i class="fa-solid fa-hospital"></i></div>
+                    <h2>Hospital Management System</h2>
+                    <p>System to manage patients, appointments, and workflows using clean architecture.</p>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-tag">.NET</span>
+                    <span class="tech-tag">SQL Server</span>
+                    <span class="tech-tag">C#</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/Abdullah-Ahmad-Abdulhamid/Flutter_To_do.git" target="_blank" class="project-card">
+                <div>
+                    <div class="project-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h2>Flutter To-Do</h2>
+                    <p>Cross-platform app using Firebase for authentication and real-time storage.</p>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-tag">Flutter</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">Dart</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/Abdullah-Ahmad-Abdulhamid/To-Do-List-App-ASP.NET-MVC..git" target="_blank" class="project-card">
+                <div>
+                    <div class="project-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h2>Advanced MVC To-Do</h2>
+                    <p>Task manager built using ASP.NET MVC and Entity Framework.</p>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-tag">ASP.NET MVC</span>
+                    <span class="tech-tag">EF</span>
+                    <span class="tech-tag">Bootstrap</span>
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeContact">&times;</span>
+
+            <h2>Let's Connect</h2>
+            <p>I'm open to new projects and opportunities.</p>
+
+                  <div class="modal-body">
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                    <div class="modal-links">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdallah.0523080@gmail.com" target="_blank" class="m-link">
+                            <i class="fa-solid fa-envelope" style="color: #ea4335;"></i> Email Me
+                        </a>
+                        <a href="https://wa.me/201555199359" target="_blank" class="m-link">
+                            <i class="fa-brands fa-whatsapp" style="color: #25d366;"></i> WhatsApp
+                        </a>
+                        <a href="https://www.linkedin.com/in/%D9%90abdullah-ahmed-79b57a377/" target="_blank" class="m-link">
+                            <i class="fa-brands fa-linkedin" style="color: #0077b5;"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/Abdullah-Ahmad-Abdulhamid" target="_blank" class="m-link">
+                            <i class="fa-brands fa-github"></i> GitHub Profile
+                        </a>
+                    </div>
+                </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Abdullah Ahmed
+    </footer>
+
+</div>
+
+<script>
+    const contactModal = document.getElementById("contactModal");
+    const openContact = document.getElementById("openContact");
+    const closeContact = document.getElementById("closeContact");
+
+    openContact.onclick = (e) => {
+        e.preventDefault();
+        contactModal.style.display = "flex";
+    };
+
+    closeContact.onclick = () => {
+        contactModal.style.display = "none";
+    };
+
+    window.onclick = (e) => {
+        if (e.target === contactModal) {
+            contactModal.style.display = "none";
+        }
+    };
+</script>
+
+</body>
+</html>

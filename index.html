@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Ahmed | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">A<span>A</span></div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="javascript:void(0)" onclick="modals.contact.style.display = 'flex'">Contact</a>
+            </nav>
+        </header>
+
+        <main class="hero-section">
+            <div class="hero-content">
+                <div class="profile-container">
+                    <img src="profile-pic (4).png" alt="Abdullah Ahmed" class="profile-pic">
+                </div>
+                <div class="text-content">
+                    <h4>ABDULLAH AHMED ABDULHAMID</h4>
+                    <h1>Aspiring Full-Stack Developer & <br>Competitive Programmer</h1>
+                    <p>I build scalable web and mobile applications using the .NET Ecosystem, Microsoft SQL Server, React.js, Flutter, and Firebase. Driven by a deep passion for problem-solving, I thrive on translating complex logic into efficient, real-world solutions.</p>
+                </div>
+            </div>
+
+            <div class="achievements-container">
+                <div class="section-title">
+                    <i class="fa-solid fa-border-all"></i> ACHIEVEMENTS
+                </div>
+                <div class="cards-grid">
+                    <div class="card clickable" id="efpcCard">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>EFPC 7th Place</h3>
+                        <p>Team AZAX (C++)</p>
+                        <span class="click-hint">Click for medals & rank</span>
+                    </div>
+
+                    <div class="card clickable" id="nasaCard">
+                        <i class="fa-solid fa-rocket"></i>
+                        <h3>NASA Space Apps</h3>
+                        <p>2024 with Team GGH</p>
+                        <span class="click-hint">Click for details</span>
+                    </div>
+
+                    <div class="card clickable" id="ecpcCard">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>ECPC Teens 2025</h3>
+                        <p>Honorable Mention - Runtime Error</p>
+                        <span class="click-hint">Click for certs & story</span>
+                    </div>
+
+                    <div class="card clickable" id="digitopiaCard">
+                        <i class="fa-solid fa-globe"></i>
+                        <h3>Digitopia</h3>
+                        <p>with Team NEXUS</p>
+                        <span class="click-hint">Click for project info</span>
+                    </div>
+
+                    <div class="card tech-card">
+                        <div class="tech-icons">
+                            <i class="fa-brands fa-react"></i>
+                            <i class="fa-solid fa-server"></i>
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>ASP.NET, SQL Server, React, Flutter</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <button class="btn primary" onclick="window.location.href='projects.html'">View My Projects</button>
+                <button class="btn secondary" id="contactBtn">Contact Me</button>
+            </div>
+        </main>
+
+        <div id="nasaModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="closeNasa">&times;</span>
+                <div class="modal-header">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg" alt="NASA Logo" width="50">
+                    <h2>NASA Space Apps 2024</h2>
+                </div>
+                <div class="modal-body">
+                    <h3>Project Name: <span style="color: #3b82f6;">GGH Solution</span></h3>
+                    <p>We developed an interactive educational platform designed to simplify the UN Sustainable Development Goals (SDGs).</p>
+                    <div class="modal-links">
+                        <a href="https://drive.google.com/file/d/1aA5feHE3NCiKBP5RKhdea4tJRP1nVj7U/view?usp=drive_link" target="_blank" class="m-link"><i class="fa-solid fa-certificate"></i> Certificate</a>
+                        <a href="https://abdullah-ahmad-abdulhamid.github.io/Nasa-Space-Apps-2024/" target="_blank" class="m-link"><i class="fa-solid fa-globe"></i> Website</a>
+                        <a href="https://github.com/Abdullah-Ahmad-Abdulhamid/Nasa-Space-Apps-2024.git" target="_blank" class="m-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="efpcModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="closeEfpc">&times;</span>
+                <div class="modal-header">
+                    <i class="fa-solid fa-medal" style="font-size: 40px; color: #ffd700;"></i>
+                    <h2>EFPC 2024 - Team AZAX</h2>
+                </div>
+                <div class="modal-body">
+                    <h3>Rank: <span style="color: #3b82f6;">7th Place Overall</span></h3>
+                    <p>Solving complex algorithmic problems using <strong>C++</strong>. Our team earned both Silver and Bronze medals in this intense competition.</p>
+                    <div class="modal-links">
+                        <a href="https://drive.google.com/file/d/1ATtJHMCPvQLINnEB2uIwR5YADKKtzTLr/view?usp=drive_link" target="_blank" class="m-link"><i class="fa-solid fa-ranking-star"></i> Rank Proof</a>
+                        <a href="https://drive.google.com/file/d/1qxIHlKCG5oi0-w5eyWPjrVU5Bpk6IzSL/view?usp=drive_link" target="_blank" class="m-link"><i class="fa-solid fa-users"></i> Team Photo</a>
+                        <a href="https://drive.google.com/file/d/1tRKDr4-5qY3F8ytnkm6467ClF-dJZic_/" target="_blank" class="m-link"><i class="fa-solid fa-medal" style="color: #C0C0C0;"></i> Silver Medal</a>
+                        <a href="https://drive.google.com/file/d/1SULuga_ILw2oWt9PgyHmuUBNnk5qPUJa/" target="_blank" class="m-link"><i class="fa-solid fa-medal" style="color: #CD7F32;"></i> Bronze Medal</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="ecpcModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="closeEcpc">&times;</span>
+                <div class="modal-header">
+                    <i class="fa-solid fa-laptop-code" style="font-size: 40px; color: #3b82f6;"></i>
+                    <h2>ECPC Teens 2025</h2>
+                </div>
+                <div class="modal-body">
+                    <h3>Team: <span style="color: #3b82f6;">Runtime Error</span></h3>
+                    <p>Honorable Mention in the 2025 ICPC Egyptian Teens Programming Contest. A milestone in competitive programming.</p>
+                    <div class="modal-links">
+                        <a href="https://drive.google.com/file/d/1x0YfQ91aseG9Ziv6W0I06HApLxrFXHk1/view?usp=drive_link" target="_blank" class="m-link"><i class="fa-solid fa-certificate"></i> My Certificate</a>
+                        <a href="https://drive.google.com/file/d/1sd03P2Bj3CjVGDOCJykZWE8WZqdAthb3/view?usp=sharing" target="_blank" class="m-link"><i class="fa-solid fa-award"></i> Team Honorable Mention</a>
+                        <a href="https://drive.google.com/file/d/18fGRI8J8n_NiRUepQakpZMgvzWNq2nRf/view?usp=drive_link" target="_blank" class="m-link"><i class="fa-solid fa-image"></i> Team Photo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="digitopiaModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="closeDigitopia">&times;</span>
+                <div class="modal-header">
+                    <i class="fa-solid fa-lightbulb" style="font-size: 40px; color: #10b981;"></i>
+                    <h2>Digitopia - Team NEXUS</h2>
+                </div>
+                <div class="modal-body">
+                    <h3>Project: <span style="color: #10b981;">Maharty Platform</span></h3>
+                    <p>Developed “Maharty Platform”, a solution designed to help users improve and showcase their skills through a modern digital environment.</p>
+                    <div class="modal-links">
+                        <a href="https://drive.google.com/file/d/1Y__fb-cbCZVBGBheMmXaty4aPXDyKu_S/view?usp=drive_link" target="_blank" class="m-link"><i class="fa-solid fa-certificate"></i> Certificate</a>
+                        <a href="https://github.com/Abdullah-Ahmad-Abdulhamid/Digitopia.git" target="_blank" class="m-link"><i class="fa-brands fa-github"></i> Project GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="contactModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="closeContact">&times;</span>
+                <div class="modal-header">
+                    <i class="fa-solid fa-address-card" style="font-size: 40px; color: var(--accent-color);"></i>
+                    <h2>Let's Connect</h2>
+                </div>
+                <div class="modal-body">
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                    <div class="modal-links">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdallah.0523080@gmail.com" target="_blank" class="m-link">
+                            <i class="fa-solid fa-envelope" style="color: #ea4335;"></i> Email Me
+                        </a>
+                        <a href="https://wa.me/201555199359" target="_blank" class="m-link">
+                            <i class="fa-brands fa-whatsapp" style="color: #25d366;"></i> WhatsApp
+                        </a>
+                        <a href="https://www.linkedin.com/in/%D9%90abdullah-ahmed-79b57a377/" target="_blank" class="m-link">
+                            <i class="fa-brands fa-linkedin" style="color: #0077b5;"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/Abdullah-Ahmad-Abdulhamid" target="_blank" class="m-link">
+                            <i class="fa-brands fa-github"></i> GitHub Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 Abdullah Ahmed
+        </footer>
+    </div>
+
+    <script>
+        const modals = {
+            nasa: document.getElementById("nasaModal"),
+            efpc: document.getElementById("efpcModal"),
+            ecpc: document.getElementById("ecpcModal"),
+            digitopia: document.getElementById("digitopiaModal"),
+            contact: document.getElementById("contactModal")
+        };
+
+        const btns = {
+            nasa: document.getElementById("nasaCard"),
+            efpc: document.getElementById("efpcCard"),
+            ecpc: document.getElementById("ecpcCard"),
+            digitopia: document.getElementById("digitopiaCard"),
+            contact: document.getElementById("contactBtn")
+        };
+
+        const closeBtns = {
+            nasa: document.getElementById("closeNasa"),
+            efpc: document.getElementById("closeEfpc"),
+            ecpc: document.getElementById("closeEcpc"),
+            digitopia: document.getElementById("closeDigitopia"),
+            contact: document.getElementById("closeContact")
+        };
+
+        // Open Logic
+        btns.nasa.onclick = () => modals.nasa.style.display = "flex";
+        btns.efpc.onclick = () => modals.efpc.style.display = "flex";
+        btns.ecpc.onclick = () => modals.ecpc.style.display = "flex";
+        btns.digitopia.onclick = () => modals.digitopia.style.display = "flex";
+        btns.contact.onclick = () => modals.contact.style.display = "flex";
+
+        // Close Logic
+        Object.keys(closeBtns).forEach(key => {
+            closeBtns[key].onclick = () => modals[key].style.display = "none";
+        });
+
+        window.onclick = (event) => {
+            Object.values(modals).forEach(modal => {
+                if (event.target == modal) modal.style.display = "none";
+            });
+        };
+    </script>
+</body>
+</html>
